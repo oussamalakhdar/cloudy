@@ -44,3 +44,7 @@ The application (`inception/`) is three containers on one network:
 
 - There is no teardown step. Terminate the instance and delete the VPC resources in AWS when you are done, to avoid charges.
 - The AMI id is specific to `us-east-1` and Amazon Linux 2.
+
+## Credits
+
+The initial `inception/` Docker Compose stack was contributed by `jchakir`. See the commit history.
